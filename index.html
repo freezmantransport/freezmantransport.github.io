@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Freezman Transport | Soluciones de soporte al transporte en Zapopan</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Freezman Transport, S.A. de R.L. de C.V. ofrece soluciones especializadas de soporte al transporte para carga refrigerada y general en Zapopan y todo México.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: "Inter", sans-serif;
+background-color: #050509;
+color: #ffffff;
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+}
+
+a {
+text-decoration: none;
+color: inherit;
+}
+
+img {
+max-width: 100%;
+display: block;
+}
+
+button {
+font-family: inherit;
+border: none;
+cursor: pointer;
+}
+
+.page-wrapper {
+min-height: 100vh;
+background: radial-gradient(circle at top left, #283646 0%, #050509 55%, #050509 100%);
+position: relative;
+overflow: hidden;
+}
+
+.page-wrapper::before {
+content: "";
+position: absolute;
+inset: 0;
+background-image: url("https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1400&q=80");
+background-size: cover;
+background-position: center;
+opacity: 0.16;
+mix-blend-mode: screen;
+pointer-events: none;
+}
+
+.page-content {
+position: relative;
+z-index: 1;
+max-width: 1200px;
+margin: 0 auto;
+padding: 24px 20px 80px 20px;
+}
+
+header {
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 6px 0 18px 0;
+}
+
+.logo-box {
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+.logo-mark {
+width: 32px;
+height: 32px;
+border-radius: 12px;
+background: linear-gradient(135deg, #3bf4ff, #2dff9d);
+display: flex;
+align-items: center;
+justify-content: center;
+font-weight: 700;
+font-size: 18px;
+color: #020308;
+box-shadow: 0 0 24px rgba(59, 244, 255, 0.35);
+}
+
+.logo-text {
+display: flex;
+flex-direction: column;
+}
+
+.logo-text span:first-child {
+font-size: 16px;
+font-weight: 600;
+letter-spacing: 0.04em;
+text-transform: uppercase;
+}
+
+.logo-text span:last-child {
+font-size: 11px;
+font-weight: 400;
+color: #9ca3af;
+}
+
+.nav {
+display: flex;
+align-items: center;
+gap: 28px;
+}
+
+.nav-links {
+display: flex;
+align-items: center;
+gap: 18px;
+font-size: 14px;
+color: #d1d5db;
+}
+
+.nav-links a {
+position: relative;
+padding-bottom: 4px;
+transition: color 0.25s ease;
+}
+
+.nav-links a::after {
+content: "";
+position: absolute;
+left: 0;
+bottom: 0;
+width: 0;
+height: 2px;
+border-radius: 999px;
+background: linear-gradient(90deg, #3bf4ff, #2dff9d);
+transition: width 0.25s ease;
+}
+
+.nav-links a:hover {
+color: #ffffff;
+}
+
+.nav-links a:hover::after {
+width: 100%;
+}
+
+.nav-actions {
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+.nav-ghost-btn {
+padding: 8px 14px;
+border-radius: 999px;
+background: transparent;
+border: 1px solid rgba(148, 163, 184, 0.7);
+font-size: 13px;
+color: #e5e7eb;
+transition: background 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
+}
+
+.nav-ghost-btn:hover {
+background: rgba(15, 23, 42, 0.9);
+border-color: #e5e7eb;
+transform: translateY(-1px);
+}
+
+.nav-solid-btn {
+padding: 8px 18px;
+border-radius: 999px;
+background: radial-gradient(circle at 0% 0%, #3bf4ff, #2dff9d);
+color: #020617;
+font-size: 13px;
+font-weight: 600;
+box-shadow: 0 0 32px rgba(59, 244, 255, 0.45);
+transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.nav-solid-btn:hover {
+transform: translateY(-1px) scale(1.02);
+filter: brightness(1.05);
+box-shadow: 0 0 40px rgba(45, 255, 157, 0.4);
+}
+
+.hero {
+display: grid;
+grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+gap: 32px;
+padding: 32px 0 56px 0;
+align-items: center;
+}
+
+.hero-tagline {
+display: inline-flex;
+align-items: center;
+gap: 8px;
+padding: 4px 10px;
+border-radius: 999px;
+border: 1px solid rgba(148, 163, 184, 0.55);
+background: radial-gradient(circle at 0 0, rgba(59, 244, 255, 0.18), transparent 55%);
+font-size: 11px;
+color: #9ca3af;
+margin-bottom: 14px;
+}
+
+.hero-tag-dot {
+width: 7px;
+height: 7px;
+border-radius: 999px;
+background: radial-gradient(circle, #2dff9d, #22c55e);
+box-shadow: 0 0 14px rgba(45, 255, 157, 0.8);
+}
+
+.hero-title {
+font-size: clamp(32px, 4.1vw, 42px);
+line-height: 1.1;
+font-weight: 700;
+letter-spacing: -0.04em;
+margin-bottom: 12px;
+}
+
+.hero-title span {
+background: linear-gradient(90deg, #3bf4ff, #2dff9d);
+-webkit-background-clip: text;
+color: transparent;
+}
+
+.hero-subtitle {
+font-size: 14px;
+line-height: 1.7;
+color: #e5e7eb;
+max-width: 460px;
+margin-bottom: 22px;
+}
+
+.hero-cta-row {
+display: flex;
+align-items: center;
+gap: 14px;
+margin-bottom: 20px;
+flex-wrap: wrap;
+}
+
+.hero-main-btn {
+padding: 11px 24px;
+border-radius: 999px;
+background: radial-gradient(circle at 0% 0%, #3bf4ff, #2dff9d);
+color: #020617;
+font-size: 14px;
+font-weight: 600;
+box-shadow: 0 0 38px rgba(59, 244, 255, 0.6);
+display: inline-flex;
+align-items: center;
+gap: 8px;
+transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+}
+
+.hero-main-btn:hover {
+transform: translateY(-1px) scale(1.03);
+filter: brightness(1.08);
+box-shadow: 0 0 46px rgba(45, 255, 157, 0.55);
+}
+
+.hero-main-btn span {
+font-size: 16px;
+}
+
+.hero-secondary-btn {
+padding: 10px 18px;
+border-radius: 999px;
+border: 1px solid rgba(148, 163, 184, 0.8);
+background: rgba(15, 23, 42, 0.9);
+color: #e5e7eb;
+font-size: 13px;
+display: inline-flex;
+align-items: center;
+gap: 8px;
+transition: background 0.25s ease, border-color 0.25s ease, transform 0.22s ease;
+}
+
+.hero-secondary-btn:hover {
+background: rgba(15, 23, 42, 1);
+border-color: #e5e7eb;
+transform: translateY(-1px);
+}
+
+.hero-secondary-btn span {
+font-size: 16px;
+}
+
+.hero-meta {
+font-size: 11px;
+color: #9ca3af;
+display: flex;
+flex-direction: column;
+gap: 6px;
+margin-top: 4px;
+}
+
+.hero-meta strong {
+color: #e5e7eb;
+font-weight: 500;
+}
+
+.hero-meta-icons {
+display: flex;
+align-items: center;
+gap: 12px;
+flex-wrap: wrap;
+}
+
+.hero-meta-pill {
+padding: 4px 9px;
+border-radius: 999px;
+background: rgba(15, 23, 42, 0.9);
+border: 1px solid rgba(51, 65, 85, 0.9);
+font-size: 11px;
+color: #9ca3af;
+}
+
+.hero-right {
+position: relative;
+}
+
+.hero-grid {
+display: grid;
+grid-template-columns: repeat(2, minmax(0, 1fr));
+gap: 14px;
+}
+
+.hero-card {
+border-radius: 18px;
+background: radial-gradient(circle at top left, rgba(55, 65, 81, 0.9), #020617);
+border: 1px solid rgba(148, 163, 184, 0.65);
+padding: 14px 14px 16px 14px;
+box-shadow: 0 0 32px rgba(15, 23, 42, 0.9);
+}
+
+.hero-card-header {
+display: flex;
+align-items: center;
+justify-content: space-between;
+margin-bottom: 10px;
+}
+
+.hero-card-label {
+font-size: 11px;
+color: #d1d5db;
+}
+
+.hero-card-badge {
+font-size: 10px;
+padding: 3px 8px;
+border-radius: 999px;
+background: rgba(15, 23, 42, 0.9);
+border: 1px solid rgba(148, 163, 184, 0.8);
+}
+
+.hero-card-main {
+font-size: 22px;
+font-weight: 600;
+margin-bottom: 4px;
+}
+
+.hero-card-sub {
+font-size: 11px;
+color: #9ca3af;
+margin-bottom: 10px;
+}
+
+.hero-card-footer {
+display: flex;
+align-items: center;
+justify-content: space-between;
+font-size: 11px;
+color: #9ca3af;
+}
+
+.hero-card-pill {
+padding: 4px 10px;
+border-radius: 999px;
+background: radial-gradient(circle at 0 0, rgba(45, 255, 157, 0.18), transparent 60%);
+border: 1px solid rgba(45, 255, 157, 0.6);
+color: #bbf7d0;
+}
+
+.hero-stats {
+margin-top: 16px;
+display: flex;
+gap: 10px;
+flex-wrap: wrap;
+}
+
+.hero-stats-item {
+flex: 1 1 90px;
+border-radius: 14px;
+background: rgba(15, 23, 42, 0.95);
+border: 1px solid rgba(30, 64, 175, 0.75);
+padding: 10px 12px;
+}
+
+.hero-stats-item strong {
+display: block;
+font-size: 17px;
+margin-bottom: 2px;
+}
+
+.hero-stats-item span {
+font-size: 11px;
+color: #9ca3af;
+}
+
+.section {
+padding: 46px 0;
+border-top: 1px solid rgba(31, 41, 55, 0.9);
+}
+
+.section-header {
+display: flex;
+align-items: flex-end;
+justify-content: space-between;
+gap: 20px;
+margin-bottom: 26px;
+flex-wrap: wrap;
+}
+
+.section-kicker {
+font-size: 11px;
+letter-spacing: 0.18em;
+text-transform: uppercase;
+color: #9ca3af;
+margin-bottom: 6px;
+}
+
+.section-title {
+font-size: 24px;
+letter-spacing: -0.03em;
+margin-bottom: 4px;
+}
+
+.section-title span {
+background: linear-gradient(90deg, #3bf4ff, #2dff9d);
+-webkit-background-clip: text;
+color: transparent;
+}
+
+.section-subtitle {
+font-size: 13px;
+color: #9ca3af;
+max-width: 420px;
+}
+
+.section-note {
+font-size: 12px;
+color: #9ca3af;
+max-width: 360px;
+}
+
+.about-grid {
+display: grid;
+grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+gap: 28px;
+}
+
+.about-text {
+font-size: 14px;
+line-height: 1.8;
+color: #e5e7eb;
+}
+
+.about-highlight {
+margin-top: 16px;
+display: flex;
+flex-wrap: wrap;
+gap: 14px;
+}
+
+.about-pill {
+padding: 6px 12px;
+border-radius: 999px;
+background: rgba(15, 23, 42, 0.92);
+border: 1px solid rgba(55, 65, 81, 0.8);
+font-size: 11px;
+color: #d1d5db;
+}
+
+.about-card {
+border-radius: 18px;
+background: radial-gradient(circle at top left, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 1));
+border: 1px solid rgba(55, 65, 81, 0.95);
+padding: 16px 16px 18px 16px;
+display: flex;
+flex-direction: column;
+gap: 10px;
+}
+
+.about-card-title {
+font-size: 14px;
+font-weight: 600;
+}
+
+.about-card-metric {
+font-size: 22px;
+font-weight: 600;
+}
+
+.about-card-label {
+font-size: 11px;
+color: #9ca3af;
+}
+
+.about-card-footer {
+margin-top: 4px;
+font-size: 11px;
+color: #9ca3af;
+}
+
+.services-grid {
+display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 18px;
+}
+
+.service-card {
+border-radius: 18px;
+background: radial-gradient(circle at top left, rgba(15, 23, 42, 0.98), rgba(15, 23, 42, 1));
+border: 1px solid rgba(55, 65, 81, 0.9);
+padding: 18px 16px 20px 16px;
+display: flex;
+flex-direction: column;
+gap: 10px;
+transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.service-card:hover {
+transform: translateY(-4px);
+box-shadow: 0 16px 40px rgba(15, 23, 42, 0.9);
+border-color: rgba(148, 163, 184, 0.9);
+}
+
+.service-icon {
+width: 28px;
+height: 28px;
+border-radius: 999px;
+background: radial-gradient(circle at 0% 0%, #3bf4ff, #2dff9d);
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 18px;
+color: #020617;
+}
+
+.service-title {
+font-size: 15px;
+font-weight: 600;
+}
+
+.service-text {
+font-size: 13px;
+line-height: 1.7;
+color: #d1d5db;
+}
+
+.service-meta {
+margin-top: 6px;
+font-size: 11px;
+color: #9ca3af;
+}
+
+.benefits-grid {
+display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 18px;
+}
+
+.benefit-card {
+border-radius: 18px;
+background: rgba(15, 23, 42, 0.98);
+border: 1px solid rgba(51, 65, 85, 0.95);
+padding: 18px 16px 20px 16px;
+}
+
+.benefit-tag {
+font-size: 10px;
+text-transform: uppercase;
+letter-spacing: 0.18em;
+color: #9ca3af;
+margin-bottom: 6px;
+}
+
+.benefit-title {
+font-size: 15px;
+font-weight: 600;
+margin-bottom: 8px;
+}
+
+.benefit-text {
+font-size: 13px;
+line-height: 1.7;
+color: #d1d5db;
+}
+
+.benefit-footer {
+margin-top: 10px;
+font-size: 11px;
+color: #9ca3af;
+}
+
+.process-timeline {
+display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 16px;
+margin-top: 10px;
+}
+
+.process-step {
+position: relative;
+border-radius: 18px;
+background: rgba(15, 23, 42, 0.98);
+border: 1px solid rgba(55, 65, 81, 0.95);
+padding: 18px 16px 20px 16px;
+}
+
+.process-number {
+width: 26px;
+height: 26px;
+border-radius: 999px;
+background: radial-gradient(circle at 0% 0%, #3bf4ff, #2dff9d);
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 13px;
+font-weight: 600;
+color: #020617;
+margin-bottom: 10px;
+}
+
+.process-title {
+font-size: 14px;
+font-weight: 600;
+margin-bottom: 8px;
+}
+
+.process-text {
+font-size: 13px;
+line-height: 1.7;
+color: #d1d5db;
+}
+
+.process-arrow {
+position: absolute;
+right: -22px;
+top: 50%;
+transform: translateY(-50%);
+font-size: 18px;
+color: #4b5563;
+}
+
+.process-step:last-child .process-arrow {
+display: none;
+}
+
+.contact-section-inner {
+display: grid;
+grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+gap: 28px;
+align-items: center;
+}
+
+.contact-copy-title {
+font-size: 20px;
+letter-spacing: -0.03em;
+margin-bottom: 10px;
+}
+
+.contact-copy-text {
+font-size: 13px;
+color: #d1d5db;
+margin-bottom: 18px;
+max-width: 420px;
+}
+
+.contact-bullets {
+font-size: 12px;
+color: #9ca3af;
+display: grid;
+gap: 6px;
+margin-bottom: 18px;
+}
+
+.contact-cta-btn {
+padding: 11px 24px;
+border-radius: 999px;
+background: radial-gradient(circle at 0% 0%, #3bf4ff, #2dff9d);
+color: #020617;
+font-size: 14px;
+font-weight: 600;
+box-shadow: 0 0 36px rgba(59, 244, 255, 0.6);
+display: inline-flex;
+align-items: center;
+gap: 8px;
+transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+}
+
+.contact-cta-btn:hover {
+transform: translateY(-1px) scale(1.03);
+filter: brightness(1.07);
+box-shadow: 0 0 48px rgba(45, 255, 157, 0.55);
+}
+
+.contact-faq-card {
+border-radius: 18px;
+background: rgba(15, 23, 42, 0.98);
+border: 1px solid rgba(55, 65, 81, 0.95);
+padding: 18px 16px 20px 16px;
+font-size: 13px;
+color: #d1d5db;
+display: grid;
+gap: 10px;
+}
+
+.contact-faq-item-title {
+font-weight: 600;
+font-size: 13px;
+margin-bottom: 4px;
+}
+
+.contact-faq-item-text {
+font-size: 12px;
+color: #9ca3af;
+}
+
+.footer {
+border-top: 1px solid rgba(31, 41, 55, 0.9);
+padding-top: 22px;
+margin-top: 26px;
+font-size: 12px;
+color: #9ca3af;
+display: flex;
+flex-wrap: wrap;
+gap: 16px;
+justify-content: space-between;
+}
+
+.footer-col {
+display: flex;
+flex-direction: column;
+gap: 4px;
+}
+
+.footer-label {
+font-size: 11px;
+text-transform: uppercase;
+letter-spacing: 0.16em;
+}
+
+.footer-link {
+font-size: 12px;
+color: #e5e7eb;
+}
+
+.footer-address {
+max-width: 260px;
+}
+
+.modal-backdrop {
+position: fixed;
+inset: 0;
+background: rgba(0, 0, 0, 0.72);
+display: flex;
+align-items: center;
+justify-content: center;
+opacity: 0;
+pointer-events: none;
+transition: opacity 0.25s ease;
+z-index: 40;
+padding: 16px;
+}
+
+.modal-backdrop.active {
+opacity: 1;
+pointer-events: auto;
+}
+
+.modal {
+background: radial-gradient(circle at top left, rgba(15, 23, 42, 0.98), #020617);
+border-radius: 22px;
+border: 1px solid rgba(148, 163, 184, 0.9);
+max-width: 460px;
+width: 100%;
+padding: 20px 20px 18px 20px;
+box-shadow: 0 24px 80px rgba(15, 23, 42, 0.95);
+position: relative;
+}
+
+.modal-header {
+display: flex;
+align-items: flex-start;
+justify-content: space-between;
+gap: 12px;
+margin-bottom: 12px;
+}
+
+.modal-title {
+font-size: 18px;
+letter-spacing: -0.03em;
+}
+
+.modal-subtitle {
+font-size: 12px;
+color: #9ca3af;
+margin-bottom: 10px;
+}
+
+.modal-close-btn {
+background: transparent;
+border-radius: 999px;
+width: 26px;
+height: 26px;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 16px;
+color: #9ca3af;
+transition: background 0.2s ease, color 0.2s ease;
+}
+
+.modal-close-btn:hover {
+background: rgba(15, 23, 42, 1);
+color: #e5e7eb;
+}
+
+.form-grid {
+display: grid;
+gap: 12px;
+margin-top: 6px;
+}
+
+.form-field {
+display: flex;
+flex-direction: column;
+gap: 4px;
+}
+
+.form-label {
+font-size: 12px;
+color: #d1d5db;
+}
+
+.form-input,
+.form-textarea,
+.form-select {
+border-radius: 12px;
+border: 1px solid rgba(55, 65, 81, 0.95);
+background: rgba(15, 23, 42, 0.98);
+padding: 9px 10px;
+font-size: 13px;
+color: #e5e7eb;
+font-family: inherit;
+outline: none;
+transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.form-input:focus,
+.form-textarea:focus,
+.form-select:focus {
+border-color: rgba(59, 244, 255, 0.9);
+box-shadow: 0 0 0 1px rgba(59, 244, 255, 0.55);
+background: rgba(15, 23, 42, 1);
+}
+
+.form-textarea {
+min-height: 80px;
+resize: vertical;
+}
+
+.form-helper {
+font-size: 11px;
+color: #6b7280;
+}
+
+.form-footer {
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 10px;
+margin-top: 10px;
+flex-wrap: wrap;
+}
+
+.form-submit-btn {
+padding: 10px 20px;
+border-radius: 999px;
+background: radial-gradient(circle at 0% 0%, #3bf4ff, #2dff9d);
+color: #020617;
+font-size: 14px;
+font-weight: 600;
+box-shadow: 0 0 34px rgba(59, 244, 255, 0.7);
+display: inline-flex;
+align-items: center;
+gap: 8px;
+transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+}
+
+.form-submit-btn:hover {
+transform: translateY(-1px) scale(1.02);
+filter: brightness(1.08);
+box-shadow: 0 0 42px rgba(45, 255, 157, 0.6);
+}
+
+.form-privacy {
+font-size: 11px;
+color: #6b7280;
+max-width: 220px;
+}
+
+.success-body {
+display: grid;
+gap: 10px;
+}
+
+.success-icon {
+width: 38px;
+height: 38px;
+border-radius: 999px;
+background: radial-gradient(circle at 0% 0%, #3bf4ff, #2dff9d);
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 22px;
+color: #020617;
+margin-bottom: 6px;
+}
+
+.success-title {
+font-size: 18px;
+letter-spacing: -0.03em;
+}
+
+.success-text {
+font-size: 13px;
+color: #d1d5db;
+}
+
+.success-meta {
+font-size: 11px;
+color: #9ca3af;
+}
+
+.success-btn-row {
+display: flex;
+justify-content: flex-end;
+margin-top: 10px;
+}
+
+.success-close-btn {
+padding: 8px 18px;
+border-radius: 999px;
+background: rgba(15, 23, 42, 0.98);
+border: 1px solid rgba(148, 163, 184, 0.9);
+font-size: 13px;
+color: #e5e7eb;
+transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.success-close-btn:hover {
+background: rgba(15, 23, 42, 1);
+border-color: #e5e7eb;
+}
+
+@media (max-width: 960px) {
+.hero {
+grid-template-columns: minmax(0, 1fr);
+}
+.hero-right {
+order: -1;
+}
+.about-grid {
+grid-template-columns: minmax(0, 1fr);
+}
+.services-grid {
+grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.benefits-grid {
+grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.process-timeline {
+grid-template-columns: minmax(0, 1fr);
+}
+.process-step .process-arrow {
+display: none;
+}
+.contact-section-inner {
+grid-template-columns: minmax(0, 1fr);
+}
+}
+
+@media (max-width: 720px) {
+header {
+flex-direction: column;
+align-items: flex-start;
+gap: 16px;
+}
+.nav {
+width: 100%;
+justify-content: space-between;
+}
+.nav-links {
+display: none;
+}
+.section {
+padding: 36px 0;
+}
+.services-grid {
+grid-template-columns: minmax(0, 1fr);
+}
+.benefits-grid {
+grid-template-columns: minmax(0, 1fr);
+}
+.footer {
+flex-direction: column;
+align-items: flex-start;
+}
+}
+</style>
+</head>
+<body>
+<div class="page-wrapper">
+<div class="page-content">
+<header>
+<div class="logo-box">
+<div class="logo-mark">FZ</div>
+<div class="logo-text">
+<span>Freezman Transport</span>
+<span>Soporte inteligente al transporte</span>
+</div>
+</div>
+<nav class="nav">
+<div class="nav-links">
+<a href="#inicio">Inicio</a>
+<a href="#sobre-nosotros">La empresa</a>
+<a href="#soluciones">Soluciones</a>
+<a href="#ventajas">Ventajas</a>
+<a href="#proceso">Proceso</a>
+<a href="#contacto">Contacto</a>
+</div>
+<div class="nav-actions">
+<button class="nav-ghost-btn" type="button" id="navOpenForm">Cotización rápida</button>
+<button class="nav-solid-btn" type="button" id="navScrollContact">Hablar con el equipo</button>
+</div>
+</nav>
+</header>
+<main>
+<section id="inicio" class="hero">
+<div class="hero-left">
+<div class="hero-tagline">
+<div class="hero-tag-dot"></div>
+<span>Operación monitoreada 24/7 desde Zapopan</span>
+</div>
+<h1 class="hero-title">
+Impulsa el rendimiento de tu cadena logística con <span>soporte experto al transporte</span>
+</h1>
+<p class="hero-subtitle">
+Freezman Transport, S.A. de R.L. de C.V. coordina la documentación, monitoreo y control operativo de flotas de carga refrigerada y general que cruzan diariamente Jalisco, el Bajío y la frontera norte.
+</p>
+<div class="hero-cta-row">
+<button class="hero-main-btn" type="button" id="heroOpenForm">
+<span>Comenzar ahora</span>
+<span>→</span>
+</button>
+<button class="hero-secondary-btn" type="button" id="heroScrollProcess">
+<span>▶</span>
+<span>Ver cómo trabajamos</span>
+</button>
+</div>
+<div class="hero-meta">
+<span><strong>Integrados a tus operaciones existentes.</strong> Sin cambiar de transportista, añadimos una capa de visibilidad y control para cada viaje.</span>
+<div class="hero-meta-icons">
+<div class="hero-meta-pill">Seguimiento GPS consolidado</div>
+<div class="hero-meta-pill">Control de temperatura de carga</div>
+<div class="hero-meta-pill">Gestión documental digital</div>
+</div>
+</div>
+</div>
+<div class="hero-right">
+<div class="hero-grid">
+<div class="hero-card">
+<div class="hero-card-header">
+<div class="hero-card-label">Panel de rutas refrigeradas</div>
+<div class="hero-card-badge">Actualizado en tiempo real</div>
+</div>
+<div class="hero-card-main">98.7%</div>
+<div class="hero-card-sub">viajes entregados sin ruptura de cadena de frío durante los últimos 12 meses.</div>
+<div class="hero-card-footer">
+<div>Basado en 12 840 despachos monitoreados.</div>
+<div class="hero-card-pill">Alertas proactivas por desvío</div>
+</div>
+</div>
+<div class="hero-card">
+<div class="hero-card-header">
+<div class="hero-card-label">Control de documentación</div>
+<div class="hero-card-badge">SIN papeles perdidos</div>
+</div>
+<div class="hero-card-main">+32 min</div>
+<div class="hero-card-sub">promedio de tiempo ahorrado por embarque en casetas y cruces controlados.</div>
+<div class="hero-card-footer">
+<div>Integración con portales de clientes clave.</div>
+<div class="hero-card-pill">Validación previa de viaje</div>
+</div>
+</div>
+</div>
+<div class="hero-stats">
+<div class="hero-stats-item">
+<strong>200+</strong>
+<span>Rutas activas gestionadas cada mes entre centros logísticos, plantas y CEDIS.</span>
+</div>
+<div class="hero-stats-item">
+<strong>30%</strong>
+<span>reducción de incidencias operativas reportadas por nuestros clientes en el primer año.</span>
+</div>
+<div class="hero-stats-item">
+<strong>Zapopan</strong>
+<span>base estratégica en Prolongación Vallarta para coordinar operaciones nacionales.</span>
+</div>
+</div>
+</div>
+</section>
+<section id="sobre-nosotros" class="section">
+<div class="section-header">
+<div>
+<div class="section-kicker">Quién está detrás de cada embarque</div>
+<h2 class="section-title">Freezman Transport, tu <span>equipo de soporte</span> para cada viaje</h2>
+<p class="section-subtitle">
+Desde nuestra oficina en Zapopan coordinamos la trastienda del transporte: monitoreo de unidades, verificación de documentos, coordinación de citas y respuesta inmediata ante imprevistos.
+</p>
+</div>
+<div class="section-note">
+Operamos como una extensión del área logística de nuestros clientes. Tú sigues eligiendo el transportista; nosotros nos encargamos de que cada viaje termine bien.
+</div>
+</div>
+<div class="about-grid">
+<div class="about-text">
+<p>
+Freezman Transport, S.A. de R.L. de C.V. nace para resolver un problema muy concreto: la falta de visibilidad entre lo que ocurre en ruta y lo que necesita la operación en planta y en piso de venta. Nuestro equipo combina experiencia en tráfico, transporte refrigerado, comercio exterior y herramientas digitales de monitoreo.
+</p>
+<br>
+<p>
+Desde Prolongación Vallarta No. 641, en la zona de El Bajío, coordinamos embarques nacionales y cruces hacia Estados Unidos para alimentos, farmacéuticos y mercancía sensible al tiempo. Trabajamos con paneles de control propios y plataformas de rastreo de terceros para consolidar la información en un solo lugar.
+</p>
+<br>
+<p>
+Nos involucramos en el diseño de las ventanas de carga y descarga, verificamos que los operadores cuenten con la documentación correcta antes de salir y damos seguimiento al comportamiento de la unidad en ruta. Cuando detectamos algo fuera de lo normal, activamos protocolos de comunicación con el cliente y las áreas involucradas.
+</p>
+<br>
+<p>
+Creemos que el soporte al transporte va mucho más allá de contestar llamadas; por eso mantenemos una cultura de registro de datos, análisis de causa raíz y mejora continua que permite convertir los eventos del día a día en decisiones tácticas y estratégicas para tu negocio.
+</p>
+<div class="about-highlight">
+<div class="about-pill">Monitoreo especializado en carga refrigerada</div>
+<div class="about-pill">Cobertura operativa 24/7 en temporadas pico</div>
+<div class="about-pill">Equipo bilingüe para coordinación transfronteriza</div>
+</div>
+</div>
+<div class="about-card">
+
+
+<div class="about-card-label">Embarques supervisados en los últimos años para cadenas de retail, distribuidores y fabricantes.</div>
+<div class="about-card-footer">
+Analizamos patrones de incidentes, tiempos en patio y tiempos en ruta para proponer ajustes a tus procesos y a los de tus socios de transporte. No solo reaccionamos, documentamos y aprendemos de cada viaje.
+</div>
+</div>
+</div>
+</section>
+<section id="soluciones" class="section">
+<div class="section-header">
+<div>
+<div class="section-kicker">Qué hacemos por tu operación</div>
+<h2 class="section-title">Soluciones de soporte al transporte <span>diseñadas para logística exigente</span></h2>
+<p class="section-subtitle">
+Nuestros servicios se enfocan en carga refrigerada y de alto valor, donde cada desvío, minuto y documento cuenta para mantener la promesa de servicio a tus clientes.
+</p>
+</div>
+<div class="section-note">
+Elegimos tecnologías flexibles que se adaptan al ecosistema que ya utilizas: sistemas propios, portales de clientes o plataformas de los transportistas.
+</div>
+</div>
+<div class="services-grid">
+<div class="service-card">
+<div class="service-icon">❄</div>
+<h3 class="service-title">Centro de monitoreo para carga refrigerada</h3>
+<p class="service-text">
+Supervisamos en tiempo real la ubicación de la unidad y el comportamiento de temperatura, registrando cada lectura relevante. Configuramos rangos de alarma por tipo de producto y coordinamos acciones con el operador y el transportista cuando se detecta cualquier anomalía.
+</p>
+<p class="service-text">
+Además, documentamos todo el historial del viaje, desde la precarga hasta la entrega, para que cuentes con respaldo ante auditorías, reclamaciones o revisiones internas de calidad.
+</p>
+<div class="service-meta">Ideal para alimentos, farmacéuticos y productos sensibles a la temperatura que no admiten improvisaciones.</div>
+</div>
+<div class="service-card">
+<div class="service-icon">📄</div>
+<h3 class="service-title">Gestión documental y controles de acceso</h3>
+<p class="service-text">
+Nos encargamos de revisar que cada viaje cuente con cartas porte, guías, citas y permisos necesarios antes de llegar a casetas, patios o centros de distribución. Esto reduce tiempos de espera, rechazos por documentación incompleta y costos ocultos de maniobras de última hora.
+</p>
+<p class="service-text">
+Digitalizamos y organizamos los documentos clave para que tu equipo tenga acceso centralizado y actualizado a la información de cada embarque en curso o concluido.
+</p>
+<div class="service-meta">Compatible con flujos de trabajo de comercio interior y operaciones de exportación hacia Estados Unidos.</div>
+</div>
+<div class="service-card">
+<div class="service-icon">📊</div>
+<h3 class="service-title">Análisis de desempeño y mejora continua</h3>
+<p class="service-text">
+Convertimos el ruido del día a día en indicadores claros de desempeño. Analizamos tiempos de recorrido, tiempos de espera, eventos de temperatura, rechazos y retrasos para identificar patrones y áreas de oportunidad tanto en tus procesos como en los de tus proveedores de transporte.
+</p>
+<p class="service-text">
+Con base en estos datos, proponemos ajustes en rutas, ventanas de atención, perfiles de operador y niveles de servicio pactados con tus socios logísticos.
+</p>
+<div class="service-meta">Informes periódicos con recomendaciones accionables para operaciones de logística y dirección.</div>
+</div>
+</div>
+</section>
+<section id="ventajas" class="section">
+<div class="section-header">
+<div>
+<div class="section-kicker">Por qué nuestros clientes se quedan</div>
+<h2 class="section-title">Ventajas de trabajar con un <span>equipo dedicado al soporte logístico</span></h2>
+<p class="section-subtitle">
+No somos una línea de transporte; somos el aliado que se sienta entre tu operación y tus proveedores para asegurar que cada acuerdo se cumpla en la práctica.
+</p>
+</div>
+<div class="section-note">
+Nuestro enfoque combina disciplina operativa, datos confiables y una comunicación clara con todas las partes involucradas en el viaje.
+</div>
+</div>
+<div class="benefits-grid">
+<div class="benefit-card">
+<div class="benefit-tag">Visibilidad total</div>
+<h3 class="benefit-title">Información accionable, no solo mapas de puntos</h3>
+<p class="benefit-text">
+Mientras muchas herramientas se limitan a mostrar ubicaciones, nuestro equipo interpreta lo que ocurre en ruta con criterios logísticos: ventanas de entrega, tiempos de carga, restricciones de cliente y particularidades de cada zona. Así definimos cuándo hay que intervenir y qué hacer.
+</p>
+<p class="benefit-footer">
+Tú recibes resúmenes claros, alertas priorizadas y reportes que aterrizan en decisiones concretas para tu operación.
+</p>
+</div>
+<div class="benefit-card">
+<div class="benefit-tag">Cuidamos tu producto</div>
+<h3 class="benefit-title">Especialistas en cadenas de frío complejas</h3>
+<p class="benefit-text">
+Estamos acostumbrados a trabajar con cargas que no admiten errores: cárnicos, lácteos, congelados, ingredientes y farmacéuticos. Por eso nuestros protocolos de soporte consideran tiempos máximos de apertura de puertas, uso de data loggers y coordinación con plantas para reducir riesgos.
+</p>
+<p class="benefit-footer">
+El resultado es menor merma, menos rechazos y una mejor experiencia para tus clientes finales y para tus áreas de calidad.</p>
+</div>
+<div class="benefit-card">
+<div class="benefit-tag">Escalamos contigo</div>
+<h3 class="benefit-title">Capacidad flexible para temporadas pico</h3>
+<p class="benefit-text">
+Cuando tus ventas se disparan, también lo hace la complejidad logística. Escalamos nuestro equipo de soporte y el monitoreo 24/7 en temporadas altas para absorber el incremento de rutas, manteniendo la calidad del seguimiento y la velocidad de respuesta ante cualquier incidente.
+</p>
+<p class="benefit-footer">
+Así tu equipo interno puede enfocarse en planear y negociar mientras nosotros cuidamos la ejecución diaria en campo.</p>
+</div>
+</div>
+</section>
+<section id="proceso" class="section">
+<div class="section-header">
+<div>
+<div class="section-kicker">Cómo nos integramos a tu día a día</div>
+<h2 class="section-title">Un proceso claro para <span>conectar tus rutas con nuestro equipo</span></h2>
+<p class="section-subtitle">
+Definimos protocolos desde el inicio para que cada embarque se administre igual, sin importar el volumen o la temporada del año.
+</p>
+</div>
+<div class="section-note">
+Empezamos con un piloto controlado y, conforme ganamos confianza, ampliamos gradualmente el alcance a más rutas, productos y transportistas.
+</div>
+</div>
+<div class="process-timeline">
+<div class="process-step">
+<div class="process-number">1</div>
+<h3 class="process-title">Diagnóstico y diseño del esquema de soporte</h3>
+<p class="process-text">
+Analizamos tu red actual de rutas, principales clientes, tipos de producto y niveles de servicio comprometidos. Con esa información definimos qué información necesitamos, cómo la vamos a recibir y qué eventos ameritan una intervención de nuestro equipo.
+</p>
+<div class="process-arrow">➜</div>
+</div>
+<div class="process-step">
+<div class="process-number">2</div>
+<h3 class="process-title">Arranque del piloto y calibración de alertas</h3>
+<p class="process-text">
+Seleccionamos un conjunto inicial de rutas estratégicas e iniciamos el monitoreo continuo. Ajustamos umbrales de temperatura, tiempos de espera y criterios de aviso conforme observamos el comportamiento real de la operación y los hábitos de tus socios de transporte.</p>
+<div class="process-arrow">➜</div>
+</div>
+<div class="process-step">
+<div class="process-number">3</div>
+<h3 class="process-title">Operación continua y reporteo ejecutivo</h3>
+<p class="process-text">
+Una vez calibrados los parámetros, ampliamos el alcance a más rutas y productos. Entregamos reportes periódicos para dirección y logística, con recomendaciones puntuales para reducir costos, tiempos muertos y riesgos asociados a la cadena de frío o a la seguridad de la carga.</p>
+</div>
+</div>
+</section>
+<section id="contacto" class="section">
+<div class="section-header">
+<div>
+<div class="section-kicker">Listo para hablar con nosotros</div>
+<h2 class="section-title">Conversemos sobre <span>tu operación de transporte</span></h2>
+<p class="section-subtitle">
+Cuéntanos cuántas rutas manejas, qué tipo de producto mueves y qué retos quieres resolver. Te responderemos con un esquema de soporte a la medida.
+</p>
+</div>
+<div class="section-note">
+La información enviada se utiliza únicamente para entender tu operación logística y preparar una propuesta. No compartimos tus datos con terceros.
+</div>
+</div>
+<div class="contact-section-inner">
+<div>
+<h3 class="contact-copy-title">Envíanos los detalles de tus rutas clave</h3>
+<p class="contact-copy-text">
+Nuestro equipo en Zapopan revisará tu mensaje y regresará contigo generalmente en menos de un día hábil con preguntas específicas y los siguientes pasos para un posible piloto.
+</p>
+<div class="contact-bullets">
+<span>Describe brevemente tus destinos principales y los productos que transportas.</span>
+<span>Indica si actualmente trabajas con carga refrigerada, congelada o seca.</span>
+<span>Menciona los retos más frecuentes que te gustaría reducir: retrasos, rechazos, mermas, falta de visibilidad u otros.</span>
+</div>
+<button class="contact-cta-btn" type="button" id="openFormButton">
+<span>Abrir formulario de contacto</span>
+<span>✉</span>
+</button>
+</div>
+<div class="contact-faq-card">
+<div>
+<div class="contact-faq-item-title">¿Qué tipo de empresas atiende Freezman Transport?</div>
+<p class="contact-faq-item-text">
+Trabajamos principalmente con fabricantes de alimentos, distribuidores, operadores logísticos y cadenas de retail que requieren un monitoreo cercano de rutas, sobre todo cuando hay productos refrigerados o ventanas estrictas de entrega.</p>
+</div>
+<div>
+<div class="contact-faq-item-title">¿Pueden trabajar con los transportistas que ya tengo contratados?</div>
+<p class="contact-faq-item-text">
+Sí. Nuestro modelo se basa en integrarnos a tu ecosistema actual de proveedores de transporte, aportando procesos, monitoreo y análisis de datos sin reemplazar a las líneas con las que ya confías.</p>
+</div>
+<div>
+<div class="contact-faq-item-title">¿Desde dónde operan?</div>
+<p class="contact-faq-item-text">
+Operamos desde Prolongación Vallarta No. 641, 45019 Zapopan (El Bajío), coordinando rutas nacionales y conectando con socios y clientes en todo México.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="footer-col">
+<div class="footer-label">Dirección operativa</div>
+<div class="footer-address">
+Freezman Transport, S.A. de R.L. de C.V.<br>
+Prolongación Vallarta No. 641<br>
+45019 Zapopan (El Bajío), Jalisco, México
+</div>
+</div>
+<div class="footer-col">
+<div class="footer-label">Correo corporativo</div>
+<a class="footer-link" href="mailto:info@freezmantransport.pro">info@freezmantransport.pro</a>
+</div>
+<div class="footer-col">
+<div class="footer-label">Operación</div>
+<span>Soporte al transporte para rutas nacionales y cruces hacia EE. UU.</span>
+</div>
+<div class="footer-col">
+<div class="footer-label">Privacidad</div>
+<span>Datos tratados conforme a buenas prácticas de protección de información empresarial.</span>
+</div>
+</footer>
+</div>
+</div>
+<div class="modal-backdrop" id="contactModal" aria-hidden="true">
+<div class="modal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+<div class="modal-header">
+<div>
+<h2 class="modal-title" id="contactModalTitle">Envíanos un mensaje</h2>
+<p class="modal-subtitle">
+Completa este formulario para que podamos entender mejor tu operación y preparar una respuesta útil para tu equipo.
+</p>
+</div>
+<button class="modal-close-btn" type="button" id="closeContactModal" aria-label="Cerrar formulario">×</button>
+</div>
+<form id="contactForm">
+<div class="form-grid">
+<div class="form-field">
+<label class="form-label" for="company">Nombre de la empresa</label>
+<input class="form-input" type="text" id="company" name="company" required>
+</div>
+<div class="form-field">
+<label class="form-label" for="name">Nombre de contacto</label>
+<input class="form-input" type="text" id="name" name="name" required>
+</div>
+<div class="form-field">
+<label class="form-label" for="email">Correo electrónico</label>
+<input class="form-input" type="email" id="email" name="email" required>
+<div class="form-helper">Usaremos este correo únicamente para responder a tu consulta.</div>
+</div>
+<div class="form-field">
+<label class="form-label" for="traffic">Volumen aproximado de rutas al mes</label>
+<select class="form-select" id="traffic" name="traffic">
+<option value="">Selecciona una opción</option>
+<option value="menos-50">Menos de 50 rutas</option>
+<option value="50-200">Entre 50 y 200 rutas</option>
+<option value="200-500">Entre 200 y 500 rutas</option>
+<option value="mas-500">Más de 500 rutas</option>
+</select>
+</div>
+<div class="form-field">
+<label class="form-label" for="type">Tipo de carga principal</label>
+<select class="form-select" id="type" name="type">
+<option value="">Selecciona una opción</option>
+<option value="refrigerada">Refrigerada</option>
+<option value="congelada">Congelada</option>
+<option value="seca">Seca</option>
+<option value="mixta">Combinación de varias</option>
+</select>
+</div>
+<div class="form-field">
+<label class="form-label" for="message">Cuéntanos qué necesitas mejorar</label>
+<textarea class="form-textarea" id="message" name="message" required></textarea>
+<div class="form-helper">Por ejemplo: reducir mermas, mejorar puntualidad, más visibilidad de rutas, etc.</div>
+</div>
+</div>
+<div class="form-footer">
+<button class="form-submit-btn" type="submit">
+<span>Enviar mensaje</span>
+<span>→</span>
+</button>
+<p class="form-privacy">
+Al enviar este formulario aceptas que analicemos la información para preparar una respuesta personalizada.
+</p>
+</div>
+</form>
+</div>
+</div>
+<div class="modal-backdrop" id="successModal" aria-hidden="true">
+<div class="modal" role="dialog" aria-modal="true" aria-labelledby="successModalTitle">
+<div class="success-body">
+<div class="success-icon">✓</div>
+<h2 class="success-title" id="successModalTitle">Tu mensaje ha sido enviado</h2>
+<p class="success-text">
+Gracias por compartir los detalles de tu operación. Nuestro equipo revisará la información y se pondrá en contacto contigo a la brevedad por correo electrónico.
+</p>
+<p class="success-meta">
+Si necesitas agregar algún dato adicional, puedes responder directamente al correo de confirmación que recibirás en tu bandeja de entrada.
+</p>
+</div>
+<div class="success-btn-row">
+<button class="success-close-btn" type="button" id="closeSuccessModal">Cerrar</button>
+</div>
+</div>
+</div>
+<script>
+var contactModal = document.getElementById("contactModal");
+var successModal = document.getElementById("successModal");
+var openFormButton = document.getElementById("openFormButton");
+var navOpenForm = document.getElementById("navOpenForm");
+var heroOpenForm = document.getElementById("heroOpenForm");
+var closeContactModal = document.getElementById("closeContactModal");
+var closeSuccessModal = document.getElementById("closeSuccessModal");
+var navScrollContact = document.getElementById("navScrollContact");
+var heroScrollProcess = document.getElementById("heroScrollProcess");
+var contactForm = document.getElementById("contactForm");
+
+function openModal(modal) {
+if (!modal) return;
+modal.classList.add("active");
+modal.setAttribute("aria-hidden", "false");
+}
+
+function closeModal(modal) {
+if (!modal) return;
+modal.classList.remove("active");
+modal.setAttribute("aria-hidden", "true");
+}
+
+function scrollToSection(id) {
+var el = document.getElementById(id);
+if (!el) return;
+el.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+if (openFormButton) {
+openFormButton.addEventListener("click", function () {
+openModal(contactModal);
+});
+}
+
+if (navOpenForm) {
+navOpenForm.addEventListener("click", function () {
+openModal(contactModal);
+});
+}
+
+if (heroOpenForm) {
+heroOpenForm.addEventListener("click", function () {
+openModal(contactModal);
+});
+}
+
+if (closeContactModal) {
+closeContactModal.addEventListener("click", function () {
+closeModal(contactModal);
+});
+}
+
+if (closeSuccessModal) {
+closeSuccessModal.addEventListener("click", function () {
+closeModal(successModal);
+});
+}
+
+if (navScrollContact) {
+navScrollContact.addEventListener("click", function () {
+scrollToSection("contacto");
+});
+}
+
+if (heroScrollProcess) {
+heroScrollProcess.addEventListener("click", function () {
+scrollToSection("proceso");
+});
+}
+
+window.addEventListener("click", function (event) {
+if (event.target === contactModal) {
+closeModal(contactModal);
+}
+if (event.target === successModal) {
+closeModal(successModal);
+}
+});
+
+window.addEventListener("keydown", function (event) {
+if (event.key === "Escape") {
+closeModal(contactModal);
+closeModal(successModal);
+}
+});
+
+if (contactForm) {
+contactForm.addEventListener("submit", function (event) {
+event.preventDefault();
+closeModal(contactModal);
+setTimeout(function () {
+openModal(successModal);
+}, 120);
+contactForm.reset();
+});
+}
+</script>
+</body>
+</html>
